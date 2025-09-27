@@ -221,5 +221,4 @@ const alice = {
 console.log(alice);
 console.log(alice.lastName);
 console.log(typeof alice);
-console.log(`${alice.firstName has 
-  
+console.log(`${alice.lastName} has ${alice.friends.length} friends out of which his best friend is ${alice.friends[alice.friends.length -1]}`);
